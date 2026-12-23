@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Clock</string>
+    <string name="tab_world_clock">World Clock</string>
+    <string name="tab_alarms">Alarms</string>
+    <string name="tab_stopwatch">Stopwatch</string>
+    <string name="tab_timers">Timers</string>
+    <string name="action_add">Add</string>
+    <string name="action_add_city">Add City</string>
+    <string name="action_add_alarm">Add Alarm</string>
+    <string name="action_edit_alarm">Edit Alarm</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_lap">Lap</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_set_duration">Set Duration</string>
+    <string name="label_alarm_name">Label</string>
+    <string name="label_alarm_hint">Alarm label</string>
+    <string name="label_search_cities">Search city or timezone</string>
+    <string name="label_no_alarms">No alarms set</string>
+    <string name="label_no_alarms_hint">Tap + to schedule your first alarm</string>
+    <string name="label_no_cities">No cities added</string>
+    <string name="label_no_cities_hint">Tap + to track time zones around the world</string>
+    <string name="label_timer_done">Time is up</string>
+    <string name="label_laps">Laps</string>
+    <string name="label_one_time">One-time</string>
+    <string name="label_every_day">Every day</string>
+    <string name="label_weekdays">Weekdays</string>
+    <string name="label_weekends">Weekends</string>
+</resources>

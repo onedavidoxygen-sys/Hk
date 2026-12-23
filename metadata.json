@@ -1,0 +1,6 @@
+{
+  "name": "Clock",
+  "description": "Precision dark-mode clock app featuring World Clock, Alarms, Stopwatch with laps, and Countdown Timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
